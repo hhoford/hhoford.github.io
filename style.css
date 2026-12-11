@@ -44,6 +44,17 @@ header{position:absolute;z-index:2;top:clamp(20px,3vw,40px);left:clamp(20px,3vw,
 #page-close{position:absolute;top:clamp(66px,7vw,90px);right:clamp(18px,3vw,42px);background:none;border:0;font-size:24px;width:36px;height:36px;padding:0}
 #page-content{font-size:clamp(12px,1.3vw,16px);line-height:1.6;overflow-wrap:anywhere}
 #page-content a{color:#423c2c;text-underline-offset:5px}
+#life-sources{color:#6d6558}
+#life-sources>summary{width:fit-content;list-style:none;font-size:7pt;line-height:1.5;padding:6px 0;cursor:pointer}
+#life-sources>summary::-webkit-details-marker{display:none}
+#life-sources ol{list-style:none;margin:4px 0 0;padding:0;font-size:12px;line-height:1.55}
+#life-sources li{display:grid;grid-template-columns:minmax(7em,26%) 1fr;gap:.7em;margin:0 0 .65em}
+#life-sources a{color:inherit;text-underline-offset:2px}
+#life-sources :is(summary,a):is(:hover,:focus-visible){color:#392f27;text-decoration:underline}
+#life-sources summary:focus-visible{outline:1px solid currentColor;outline-offset:2px}
+@media(max-width:700px),(hover:none) and (pointer:coarse){
+  #life-sources>summary{font-size:12px}
+}
 body[data-page-open="true"] #world{width:50%}
 body[data-page-open="true"] #pages{left:calc(50% + clamp(24px,5vw,80px));right:24px;justify-content:flex-start}
 #building-links{position:absolute;inset:0;overflow:clip;pointer-events:none}

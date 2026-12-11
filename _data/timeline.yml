@@ -1,0 +1,114 @@
+person: Hugh Hoford
+events:
+  - start: 2008-08
+    event: Hi-Sierra International Scout Rendezvous
+    sources:
+      - title: Hi-Sierra International Scout Rendezvous
+        url: https://www.1tss.org/events.html
+  - start: 2011-07
+    end: 2011-08
+    event: World Scout Jamboree, Sweden
+    sources:
+      - title: World Scout Jamboree, Sweden
+        url: https://www.1tss.org/events.html
+  - start: 2011-08
+    event: World Youth Day, Madrid
+    sources:
+      - title: World Youth Day, Madrid — Scout itinerary
+        url: https://www.1tss.org/events.html
+  - start: 2012-06
+    event: UWI secondary-school essay competition — first place
+    sources:
+      - title: Secondary School Essay Competition — UWI results
+        url: https://sta.uwi.edu/conferences/12/revenue/index.asp
+      - title: UWI essay competition brief
+        url: https://sta.uwi.edu/conferences/12/revenue/EventsCORM.asp
+  - start: 2012-07
+    event: International Mathematical Olympiad — Trinidad and Tobago, Argentina
+    sources:
+      - title: IMO — Trinidad and Tobago team
+        url: https://www.imo-official.org/team_r.aspx?code=TTO&year=2012
+  - start: 2012-12
+    event: Future Diplomats Essay Competition — Best Illustrative Essay
+    sources:
+      - title: Best Illustrative Essay — Future Diplomats competition
+        url: https://www.guardian.co.tt/article-6.2.436328.0aab7e0076
+  - start: 2013-07
+    event: International Mathematical Olympiad — Trinidad and Tobago, Colombia
+    sources:
+      - title: IMO — Trinidad and Tobago team
+        url: https://www.imo-official.org/team_r.aspx?code=TTO&year=2013
+      - title: First Citizens — national mathematics team photograph
+        url: https://www.ttsec.org.tt/wp-content/uploads/2023/03/First-Citizens-Bank-Limited-Annual-Report-2013.pdf#page=65
+  - start: '2015'
+    event: Instructor, UChicago Young Scholars Program, under John Boller
+    sources:
+      - title: Young Scholars Program — UChicago on John Boller
+        url: https://news.uchicago.edu/story/young-scholars-program-offers-rich-mathematics-education
+  - start: '2017'
+    end: '2018'
+    event: Trader, Consolidated Trading
+    sources:
+      - title: Consolidated Trading — LinkedIn experience
+        url: https://www.linkedin.com/in/hugh-hoford-1a837070/
+  - start: 2017-06
+    event: S.B. in Computational and Applied Mathematics, UChicago
+    sources:
+      - title: UChicago — 530th Convocation
+        url: https://campub.lib.uchicago.edu/text/?docId=mvol-0447-2017-0610
+  - start: 2018-12
+    event: Acknowledgment for comments, Anthony Lee Zhang’s derivatives paper
+    sources:
+      - title: Competition and Manipulation in Derivative Contract Markets — acknowledgment
+        url: https://economics.sas.upenn.edu/system/files/2019-01/ZhangAnthony_jmp.pdf#page=1
+      - title: Zhang — Journal of Financial Economics publication
+        url: https://doi.org/10.1016/j.jfineco.2022.02.001
+  - start: 2019-02
+    end: 2022-01
+    event: Senior Quantitative Software Engineer, Rossignol Phoenix
+    sources:
+      - title: Rossignol Phoenix — LinkedIn experience
+        url: https://www.linkedin.com/in/hugh-hoford-1a837070/
+  - start: '2020'
+    event: Research and technical acknowledgment, Mark Kumleben’s AI thesis
+    sources:
+      - title: 'Modern Artificial Intelligence: Philosophical Context and Future Consequences — acknowledgment'
+        url: https://scholarship.claremont.edu/cgi/viewcontent.cgi?article=1644&context=cgu_etd#page=3
+  - start: 2022-12
+    end: '2025'
+    event: Founder and CEO, Ibis Computing
+    sources:
+      - title: Ibis Computing — Polsky profile
+        url: https://polsky.uchicago.edu/2023/11/15/meet-the-transform-cohort-2-startups-ibis-computing/
+      - title: Ibis Computing — LinkedIn experience
+        url: https://www.linkedin.com/in/hugh-hoford-1a837070/
+  - start: 2023-04
+    end: 2024-03
+    event: Contract AI/ML Engineer, Lazer Technologies
+    sources: []
+  - start: 2023-09
+    event: Ibis Computing selected for UChicago’s Transform accelerator
+    sources:
+      - title: UChicago Transform accelerator cohort
+        url: https://polsky.uchicago.edu/2023/09/12/transform-accelerator-announces-data-science-and-ai-startups-selected-for-cohort-2/
+  - start: 2025-04
+    end: 2026-02
+    event: Software Engineer, Todyl
+    sources: []
+  - start: 2026-01
+    end: present
+    event: Founding Partner, Saburo AI
+    sources:
+      - title: Founding Partner at Saburo AI — LinkedIn
+        url: https://www.linkedin.com/in/hugh-hoford-1a837070/
+      - title: Saburo AI
+        url: https://saburo.ai/
+  - start: 2026-08
+    event: Research Factory team award and engineering contributions
+    sources:
+      - title: Research Factory — team award
+        url: https://www.wemakedevs.org/case-studies/bright-data
+      - title: Research Factory — implementation and documentation
+        url: https://github.com/bgoconnor/port-brightdata-signoz-hackathon-kit/pull/1
+      - title: Research Factory — SigNoz integration
+        url: https://github.com/bgoconnor/port-brightdata-signoz-hackathon-kit/pull/6

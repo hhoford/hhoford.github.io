@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,7 +8,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#e8d7b3">
   <title>Hugh Hoford</title>
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
+  <script id="timeline" type="application/json">{{ site.data.timeline | jsonify | replace: '<', '\u003c' }}</script>
 </head>
 <body>
   <main id="world">
@@ -35,6 +39,38 @@
         <p>He attended St Mary's College, Port of Spain and holds a degree in Mathematics from the University of Chicago.</p>
         <p>He is a lover of the sea and supporter of Tottenham F.C.</p>
         <p>He currently lives in San Francisco, California.</p>
+        <details id="life-sources">
+          <summary>Sources</summary>
+          <ol>
+            {% assign date_parts = 'start,end' | split: ',' %}
+            {% for milestone in site.data.timeline.events %}
+            <li>
+              <span>
+                {%- for part in date_parts -%}
+                  {%- assign stamp = milestone[part] -%}
+                  {%- if stamp -%}
+                    {%- if part == 'end' %} – {% endif -%}
+                    {%- if stamp contains '-' -%}
+                      {{ stamp | append: '-01' | date: '%b %Y' }}
+                    {%- else -%}
+                      {{ stamp | escape }}
+                    {%- endif -%}
+                  {%- endif -%}
+                {%- endfor -%}
+              </span>
+              <span>
+                {{ milestone.event | escape }}
+                {% if milestone.sources.size > 0 %}
+                <br>
+                {% for source in milestone.sources -%}
+                <a href="{{ source.url | escape }}">{{ source.title | escape }}</a>{% unless forloop.last %} · {% endunless %}
+                {%- endfor %}
+                {% endif %}
+              </span>
+            </li>
+            {% endfor %}
+          </ol>
+        </details>
       </section>
       <section data-page="projects" hidden>
         <p>Building HPC at <a href="https://uscompco.com" target="_blank" rel="noopener">uscompco.com</a><br>
