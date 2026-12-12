@@ -1,5 +1,6 @@
 ---
 layout: null
+description: Hugh Hoford is a Software Engineer interested in High Performance Computing and AI.
 ---
 <!doctype html>
 <html lang="en">
@@ -7,8 +8,24 @@ layout: null
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#e8d7b3">
+  <meta name="google-site-verification" content="4_b4JD-p7RbpxSiaZoIiI95vpn0oiTcU8ViUtCjPkdc">
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="https://hhoford.github.io/">
   <title>Hugh Hoford</title>
   <link rel="stylesheet" href="style.css?v=10">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": {{ site.data.timeline.person | jsonify | replace: '<', '\u003c' }},
+    "url": "https://hhoford.github.io/",
+    "sameAs": [
+      "https://github.com/hhoford",
+      "https://www.linkedin.com/in/hugh-hoford-1a837070/",
+      "https://x.com/altstudio54"
+    ]
+  }
+  </script>
   <script id="timeline" type="application/json">{{ site.data.timeline | jsonify | replace: '<', '\u003c' }}</script>
 </head>
 <body>
@@ -34,7 +51,7 @@ layout: null
     <h1 id="page-title" tabindex="-1"></h1>
     <div id="page-content">
       <section data-page="about" hidden>
-        <p>Hugh Hoford is a Software Engineer interested in High Performance Computing and AI.</p>
+        <p>{{ page.description | escape }}</p>
         <p>Hugh is from Port of Spain, Trinidad and Tobago.</p>
         <p>He attended St Mary's College, Port of Spain and holds a degree in Mathematics from the University of Chicago.</p>
         <p>He is a lover of the sea and supporter of Tottenham F.C.</p>
