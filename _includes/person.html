@@ -1,0 +1,17 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": {{ site.data.timeline.person | jsonify | replace: '<', '\u003c' }},
+  "@id": "https://hhoford.github.io/#person",
+  "url": "https://hhoford.github.io/",
+  "alternateName": ["Hugh Jordan Hoford", "Hugh Jordan Anthony Hoford"],
+  "jobTitle": "Software Engineer",
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Chicago"},
+  "description": {{ page.description | jsonify }},
+  "sameAs": [
+    "https://github.com/hhoford",
+    "https://www.linkedin.com/in/hugh-hoford-1a837070/"
+  ]
+}
+</script>
