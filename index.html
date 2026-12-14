@@ -21,11 +21,36 @@ description: Hugh Hoford is a Software Engineer interested in High Performance C
     "url": "https://hhoford.github.io/",
     "alternateName": ["Hugh Jordan Hoford", "Hugh Jordan Anthony Hoford"],
     "jobTitle": "Software Engineer",
-    "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Chicago"},
+    "mainEntityOfPage": "https://hhoford.github.io/",
+    "hasOccupation": [
+      {"@type": "Occupation", "name": "Software Engineer"}
+      {%- assign jobs = "Founding Partner, Saburo AI|Founder and CEO, Ibis Computing|Senior Quantitative Software Engineer, Rossignol Phoenix|Trader, Consolidated Trading" | split: "|" -%}
+      {% for role in site.data.timeline.events reversed %}
+      {% unless jobs contains role.event %}{% continue %}{% endunless %}
+      ,{
+        "@type": "Role",
+        "roleName": {{ role.event | jsonify }},
+        "startDate": {{ role.start | jsonify }},
+        {% unless role.end == "present" %}"endDate": {{ role.end | jsonify }},{% endunless %}
+        "hasOccupation": {"@type": "Occupation", "name": {{ role.event | split: ", " | first | jsonify }}}
+      }
+      {% endfor %}
+    ],
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity", "name": "University of Chicago"},
+      {
+        "@type": "Organization",
+        "name": "Ibis Computing",
+        "founder": {"@id": "https://hhoford.github.io/#person"},
+        "description": "GPU computing brokerage",
+        "subjectOf": {"@type": "Article", "url": "https://polsky.uchicago.edu/2023/11/15/meet-the-transform-cohort-2-startups-ibis-computing/"}
+      }
+    ],
     "homeLocation": {"@type": "City", "name": "San Francisco, California"},
     "worksFor": {
       "@type": "Organization",
       "name": "Saburo AI",
+      "description": "Quantitative investing and trading",
       "url": "https://saburo.ai/"
     },
     "hasCredential": {
