@@ -27,7 +27,7 @@ events:
     event: International Mathematical Olympiad — Trinidad and Tobago, Argentina
     sources:
       - title: IMO — Trinidad and Tobago team
-        url: https://www.imo-official.org/team_r.aspx?code=TTO&year=2012
+        url: https://www.imo-official.org/results/team/year/2012/country/TTO/
   - start: 2012-12
     event: Future Diplomats Essay Competition — Best Illustrative Essay
     sources:
@@ -37,7 +37,7 @@ events:
     event: International Mathematical Olympiad — Trinidad and Tobago, Colombia
     sources:
       - title: IMO — Trinidad and Tobago team
-        url: https://www.imo-official.org/team_r.aspx?code=TTO&year=2013
+        url: https://www.imo-official.org/results/team/year/2013/country/TTO/
       - title: First Citizens — national mathematics team photograph
         url: https://www.ttsec.org.tt/wp-content/uploads/2023/03/First-Citizens-Bank-Limited-Annual-Report-2013.pdf#page=65
   - start: '2015'
